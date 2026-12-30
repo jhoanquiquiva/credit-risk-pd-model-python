@@ -1,6 +1,6 @@
-﻿data/raw/
-data/processed/
+data/
 outputs/models/
+modelo.joblib
 private_notes/
 .venv/
 __pycache__/

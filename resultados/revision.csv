@@ -1,0 +1,8 @@
+check,affected_rows
+Valores de Y distintos de 0 o 1,0
+Sexo fuera de los códigos de UCI,0
+Educación sin código documentado,345
+Estado civil sin código documentado,54
+Cupo de crédito menor o igual a cero,0
+Edad fuera de 18 a 100 años,0
+Clientes con algún pago negativo,0
